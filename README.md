@@ -12,7 +12,7 @@ I enjoy building products end-to-end, from architecture and backend systems to p
 
 ## Tech I Use
 
-`JavaScript` `TypeScript` `React` `Node.js` `Python` `Go` `PostgreSQL` `Docker` `AWS`
+`JavaScript` `TypeScript` `React` `Next.js` `Node.js` `Python` `Go` `PostgreSQL` `Docker` `AWS`
 
 ## Current Focus
 
