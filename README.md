@@ -3,7 +3,7 @@
 I build practical software focused on reliability, clean UX, and measurable outcomes.
 
 - GitHub: [github.com/treykane](https://github.com/treykane)
-- Portfolio: [treykane.com](https://treykane.com)
+- Website: [treykane.com](https://treykane.com)
 - LinkedIn: [linkedin.com/in/treykane](https://linkedin.com/in/treykane)
 
 ## About Me
